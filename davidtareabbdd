@@ -1,0 +1,13 @@
+select * from clientes;
+select nombre_provincia from provincias;
+select productos order by precio_producto desc limit 3;
+select * from ciudades order by provincia asc;
+select * from provincias where habitantes > 100000 and habitantes < 1000000;
+select c.nombre, c.apellido, ci.nombre from clientes c join ciudades ci on c.id_ciudad = ci.id;
+select ci.nombre, p.nombre from ciudades c join provincias p on ci.id_provincia = p.id;
+select sum(stock)  from productos;
+select avg(precio_producto)  from productos;
+select count(*) from clientes;
+select * from ciudades order by poblacion_ciudad desc limit 3;
+select * from productos where stock < 10;
+select * from compras order by fecha_compra desc limit 1;
